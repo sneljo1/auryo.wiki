@@ -7,7 +7,7 @@ I have created a chrome extension which intercepts your clientId from the browse
 ## Using the chrome extension
 
 ### Installation
-Navigate to the chrome store and download the [chrome extension](https://chrome.google.com/webstore/detail/auryo/ljfolgjlhbgafcjlhmikfkhnjncfjlme). Just click on **Add to chrome** to install this extension.
+Navigate to the chrome store and download the [chrome extension](https://chrome.google.com/webstore/detail/auryo/ljfolgjlhbgafcjlhmikfkhnjncfjlme). Just click on **Add to chrome** to install this extension. (Your browser needs to support Chrome extensions)
 
 ### Usage
 The process is straight forward. Click on the extension icon in the top right of your browser. This will tell you to navigate to [soundcloud.com](https://soundcloud.com).
