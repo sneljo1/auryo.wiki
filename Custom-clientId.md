@@ -14,7 +14,7 @@ The process is straight forward. Click on the extension icon in the top right of
 
 ![chrome extension icon](https://github.com/Superjo149/auryo/blob/5f44a555b8ef26d8c025529bbf3e47af7a0a9abd/.github/chrome-ext-icon.png?raw=true)
 
-When you are on this page, re-open the extension and wait until it found the clientId. Click *Launch Auryo* and it will add the clientId to the app.
+When you are on [soundcloud.com](https://soundcloud.com), re-open the extension and wait until it found the clientId. Click *Launch Auryo* and it will add the clientId to the app.
 
 ![auryo chrome extension clientId found](https://lh3.googleusercontent.com/DSDPYK3mJvM6GCt29JN08ibHtSrXkj6zZ_B3LxWriQOwlRsOLNkAo7KWttRE2dQIktzv0nnS2g=w640-h400-e365)
 
